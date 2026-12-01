@@ -1,0 +1,211 @@
+created: 20261201211400000
+modified: 20261201211400000
+tags: [[Software Engineering]] Books [[Milan Milanovic]]
+title: Laws of Software Engineering (Milan Milanović)
+type: text/vnd.tiddlywiki
+
+! Laws of Software Engineering — Dr. Milan Milanović
+
+!! Part I: Architecture & Complexity
+
+* '''Gall's Law'''
+** ''Quote:'' "A complex system that works is invariably found to have evolved from a simple system that worked."
+** ''Gist:'' Never build a massive, complex system from scratch; start with a minimal working version and iterate.
+* '''The Law of Leaky Abstractions'''
+** ''Quote:'' "All non-trivial abstractions, to some degree, are leaky."
+** ''Gist:'' No abstraction completely hides the underlying implementation; eventually, the details underneath will surface and require understanding.
+* '''Tesler's Law (Law of Conservation of Complexity)'''
+** ''Quote:'' "Every application has an inherent amount of complexity that cannot be removed or hidden. Instead, it must be dealt with, either in product development or in user interaction."
+** ''Gist:'' You cannot eliminate essential complexity—you can only decide whether the engineering team or the end user absorbs it.
+* '''CAP Theorem (Brewer's Theorem)'''
+** ''Quote:'' "In a distributed data store, it is impossible to simultaneously provide more than two out of the following three guarantees: Consistency, Availability, and Partition Tolerance."
+** ''Gist:'' Because network partitions are unavoidable in distributed systems, architects must choose between consistency and availability when a partition occurs.
+* '''Hyrum's Law (Law of Implicit Interfaces)'''
+** ''Quote:'' "With a sufficient number of users of an API, it does not matter what you promise in the contract: all observable behaviors of your system will be depended on by somebody."
+** ''Gist:'' At scale, users will inevitably rely on undocumented quirks and side effects, turning every behavior into a de facto contract.
+* '''The Second-System Effect'''
+** ''Quote:'' "The second system is the most dangerous system a man ever designs."
+** ''Gist:'' After succeeding with a restrained first system, engineers tend to over-engineer the follow-up by cramming in every feature they previously held back.
+* '''Fallacies of Distributed Computing'''
+** ''Quote:'' "The network is reliable; latency is zero; bandwidth is infinite; the network is secure; topology doesn't change; there is one administrator; transport cost is zero; the network is homogeneous."
+** ''Gist:'' Treating remote calls like local in-memory calls leads to fragile distributed architectures.
+* '''Law of Unintended Consequences'''
+** ''Quote:'' "Actions of people—and especially of governments and complex systems—always have effects that are unanticipated or unintended."
+** ''Gist:'' Every architectural change or intervention in a complex system triggers side effects that are hard to foresee.
+* '''Zawinski's Law'''
+** ''Quote:'' "Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones which can."
+** ''Gist:'' Successful software naturally suffers from feature creep until it bloats far beyond its original purpose.
+
+---
+
+!! Part II: People, Teams & Organizations
+
+* '''Conway's Law'''
+** ''Quote:'' "Organizations which design systems are constrained to produce designs which are copies of the communication structures of these organizations."
+** ''Gist:'' Your software architecture will mirror your org chart and communication boundaries whether you intend it to or not.
+* '''Brooks's Law'''
+** ''Quote:'' "Adding manpower to a late software project makes it later."
+** ''Gist:'' Onboarding overhead and exponential communication paths slow down an already behind-schedule team.
+* '''Dunbar's Number'''
+** ''Quote:'' "There is a cognitive limit to the number of people with whom one can maintain stable social relationships (roughly 150)."
+** ''Gist:'' Once an engineering organization grows past ~150 people, informal trust breaks down and formal processes become mandatory.
+* '''The Ringelmann Effect'''
+** ''Quote:'' "Individual members of a group become increasingly less productive as the size of their group increases."
+** ''Gist:'' Larger teams suffer from coordination losses and social loafing, reducing per-person output.
+* '''Price's Law'''
+** ''Quote:'' "Half of the work is done by the square root of the total number of people who participate in the work."
+** ''Gist:'' As an organization grows linearly, the core group driving most of the output grows much more slowly, while the number of non-core contributors balloons.
+* '''Putt's Law'''
+** ''Quote:'' "Technology is dominated by two types of people: those who understand what they do not manage and those who manage what they do not understand."
+** ''Gist:'' Technical competence and organizational authority frequently diverge in hierarchies.
+* '''The Peter Principle'''
+** ''Quote:'' "In a hierarchy, every employee tends to rise to his level of incompetence."
+** ''Gist:'' Promoting great engineers into management roles solely based on coding skill often strands them in jobs they aren't suited for.
+* '''The Bus Factor'''
+** ''Quote:'' "The minimum number of team members that have to suddenly disappear from a project before the project stalls due to lack of knowledgeable or competent personnel."
+** ''Gist:'' Concentrating critical system knowledge in one or two people creates an existential operational risk.
+* '''The Dilbert Principle'''
+** ''Quote:'' "Companies tend to systematically promote incompetent employees to management to get them out of the workflow."
+** ''Gist:'' In dysfunctional organizations, people who can't do the technical work are moved into leadership where they cause less direct damage to execution.
+
+---
+
+!! Part III: Time, Estimation & Planning
+
+* '''Hofstadter's Law'''
+** ''Quote:'' "It always takes longer than you expect, even when you take into account Hofstadter's Law."
+** ''Gist:'' Complex software tasks consistently overrun estimates, and padding numbers doesn't cure our optimism bias.
+* '''Parkinson's Law'''
+** ''Quote:'' "Work expands so as to fill the time available for its completion."
+** ''Gist:'' Without tight scope boundaries or deadlines, tasks absorb whatever buffer time is allocated to them.
+* '''The Ninety-Ninety Rule'''
+** ''Quote:'' "The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time."
+** ''Gist:'' Edge cases, integration, polish, and debugging at the end of a project consume far more effort than initial feature construction.
+* '''Goodhart's Law'''
+** ''Quote:'' "When a measure becomes a target, it ceases to be a good measure."
+** ''Gist:'' Tying developer incentives to metrics like lines of code, velocity, or test coverage causes teams to game the metric instead of delivering value.
+* '''Gilb's Law'''
+** ''Quote:'' "Anything you need to quantify can be measured in some way that is superior to not measuring it at all."
+** ''Gist:'' Even imperfect, rough measurements of engineering outcomes beat flying blind on gut instinct alone.
+* '''Knuth's Optimization Principle'''
+** ''Quote:'' "Premature optimization is the root of all evil (or at least most of it) in programming."
+** ''Gist:'' Optimizing code before profiling and finding real bottlenecks wastes time and ruins readability.
+
+---
+
+!! Part IV: Quality, Maintenance & Evolution
+
+* '''Murphy's Law'''
+** ''Quote:'' "Anything that can go wrong will go wrong."
+** ''Gist:'' Production systems must be designed defensively for failure, not just the happy path.
+* '''Postel's Law (The Robustness Principle)'''
+** ''Quote:'' "Be conservative in what you do, be liberal in what you accept from others."
+** ''Gist:'' Services should emit strictly valid, well-formed outputs while gracefully tolerating minor deviations in external inputs.
+* '''Broken Windows Theory'''
+** ''Quote:'' "Visible signs of neglect and disorder encourage further neglect and decay."
+** ''Gist:'' Leaving messy code, failing tests, or ignored warnings in a codebase signals that quality doesn't matter and accelerates rot.
+* '''The Boy Scout Rule'''
+** ''Quote:'' "Always leave the campground cleaner than you found it."
+** ''Gist:'' Every commit should slightly improve the surrounding code's clarity or structure rather than letting technical debt accumulate.
+* '''Technical Debt (Cunningham's Metaphor)'''
+** ''Quote:'' "Shipping first-time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite."
+** ''Gist:'' Shortcuts buy short-term speed, but unaddressed design compromises compound into crippling interest over time.
+* '''Linus's Law'''
+** ''Quote:'' "Given enough eyeballs, all bugs are shallow."
+** ''Gist:'' Broad peer review and open inspection surface defects much faster than isolated development.
+* '''Kernighan's Law'''
+** ''Quote:'' "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it."
+** ''Gist:'' Favor clear, boring, readable code over clever tricks so you can actually maintain and debug it later.
+* '''The Testing Pyramid'''
+** ''Quote:'' "Write lots of small, fast unit tests, fewer integration tests, and even fewer end-to-end UI tests."
+** ''Gist:'' Concentrate test automation at lower, faster layers to get rapid feedback without brittle, slow test suites.
+* '''The Pesticide Paradox'''
+** ''Quote:'' "If the same tests are repeated over and over again, eventually the same test cases will no longer find any new bugs."
+** ''Gist:'' Static test suites stop catching new classes of defects unless you continuously evolve and expand your tests.
+* '''Lehman's Laws of Software Evolution'''
+** ''Quote:'' "A system that is used must be continually adapted else it becomes progressively less satisfactory; as it evolves, its complexity increases unless work is done to maintain or reduce it."
+** ''Gist:'' Useful software is never "finished"—it must continuously change to stay relevant, and without active refactoring, it inevitably rots.
+* '''Sturgeon's Law'''
+** ''Quote:'' "Ninety percent of everything is crap."
+** ''Gist:'' Most frameworks, libraries, tools, and initial ideas are mediocre; filtering aggressively for the top 10% is essential.
+
+---
+
+!! Part V: Scale, Performance & Growth
+
+* '''Amdahl's Law'''
+** ''Quote:'' "The overall performance improvement gained by optimizing a single part of a system is limited by the fraction of time that the improved part is actually used."
+** ''Gist:'' Your system's sequential bottleneck caps the maximum speedup you can ever get from adding more parallel hardware.
+* '''Gustafson's Law'''
+** ''Quote:'' "Computations involving arbitrarily large data sets can be efficiently parallelized."
+** ''Gist:'' Unlike Amdahl's fixed-workload view, when workload size scales alongside compute capacity, parallel efficiency keeps growing.
+* '''Metcalfe's Law'''
+** ''Quote:'' "The value of a telecommunications network is proportional to the square of the number of connected users of the system (n²)."
+** ''Gist:'' Networked platforms and APIs gain value exponentially as more nodes and participants connect—though coordination overhead scales just as fast.
+* '''Little's Law'''
+** ''Quote:'' "The long-term average number of items (L) in a stationary system is equal to the long-term average effective arrival rate (λ) multiplied by the average time (W) that an item spends in the system (L = λW)."
+** ''Gist:'' Queue depth, throughput, and latency are mathematically locked together; reducing cycle time requires either limiting work-in-progress or increasing capacity.
+
+---
+
+!! Part VI: Coding & Design Principles
+
+* '''DRY (Don't Repeat Yourself)'''
+** ''Quote:'' "Every piece of knowledge must have a single, unambiguous, authoritative representation within a system."
+** ''Gist:'' Avoid duplicating business logic or truth across multiple places (while distinguishing true knowledge duplication from coincidental code similarity).
+* '''KISS (Keep It Simple, Stupid)'''
+** ''Quote:'' "Most systems work best if they are kept simple rather than made complicated; therefore, simplicity should be a key goal in design, and unnecessary complexity should be avoided."
+** ''Gist:'' Always choose the simplest design that solves the problem reliably.
+* '''YAGNI (You Aren't Gonna Need It)'''
+** ''Quote:'' "Always implement things when you actually need them, never when you just foresee that you need them."
+** ''Gist:'' Speculative features and premature extensibility add maintenance burden today for hypothetical requirements that rarely materialize.
+* '''SOLID Principles'''
+** ''Quote:'' "Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion."
+** ''Gist:'' Five foundational object-oriented design guidelines that keep modules decoupled, testable, and resilient to change.
+* '''The Law of Demeter (Principle of Least Knowledge)'''
+** ''Quote:'' "Each unit should have only limited knowledge about other units: only units 'closely' related to the current unit."
+** ''Gist:'' Talk only to your immediate collaborators ("don't talk to strangers") rather than chaining deep calls through nested object graphs.
+* '''Principle of Least Astonishment (Least Surprise)'''
+** ''Quote:'' "People are part of the system. The design should match the user's experience, expectations, and mental models."
+** ''Gist:'' APIs, functions, and interfaces should behave in the most intuitive, unsurprising way a caller expects.
+
+---
+
+!! Part VII: Decision-Making & Cognitive Biases
+
+* '''The Dunning-Kruger Effect'''
+** ''Quote:'' "People with low ability at a task overestimate their ability, while experts tend to underestimate their relative competence."
+** ''Gist:'' Beginners lack the meta-skill to see what they don't know, leading to overconfidence on unfamiliar technologies.
+* '''Hanlon's Razor'''
+** ''Quote:'' "Never attribute to malice that which is adequately explained by stupidity (or neglect/miscommunication)."
+** ''Gist:'' Bad code, broken builds, or missed handoffs almost always stem from honest mistakes or unclear context rather than bad intent.
+* '''Occam's Razor'''
+** ''Quote:'' "Entities should not be multiplied without necessity (among competing hypotheses, the one with the fewest assumptions should be selected)."
+** ''Gist:'' When debugging an outage, investigate the simplest, most direct explanation before blaming exotic compiler or network bugs.
+* '''The Sunk Cost Fallacy'''
+** ''Quote:'' "Continuing a behavior or endeavor as a result of previously invested resources (time, money, or effort) rather than future value."
+** ''Gist:'' Past time spent building a failing feature or framework is gone; base architectural decisions strictly on future return.
+* '''The Map Is Not the Territory'''
+** ''Quote:'' "A map is not the territory it represents, but, if correct, it has a similar structure to the territory, which accounts for its usefulness."
+** ''Gist:'' Architecture diagrams, metrics, and models are simplifications—never mistake them for how production actually behaves.
+* '''Confirmation Bias'''
+** ''Quote:'' "The tendency to search for, interpret, favor, and recall information in a way that confirms or supports one's prior beliefs."
+** ''Gist:'' Engineers naturally look for benchmarks and anecdotes that justify their favorite tech stack while ignoring flaws.
+* '''Gartner Hype Cycle & Amara's Law'''
+** ''Quote:'' "We tend to overestimate the effect of a technology in the short run and underestimate the effect in the long run."
+** ''Gist:'' New tools go through inflated hype and disillusionment before quietly reshaping the industry years later.
+* '''The Lindy Effect'''
+** ''Quote:'' "For non-perishable things like technologies and ideas, every additional day of survival implies a longer remaining life expectancy."
+** ''Gist:'' Boring, battle-tested technologies (like SQL, Linux, or HTTP) are far safer bets for core infrastructure than shiny frameworks released last month.
+* '''First Principles Thinking'''
+** ''Quote:'' "Boil things down to their most fundamental truths and reason up from there, rather than reasoning by analogy."
+** ''Gist:'' Instead of blindly copying Big Tech architectures, derive your system design from your actual constraints, traffic, and physics.
+* '''Inversion'''
+** ''Quote:'' "Invert, always invert: turn a situation or problem upside down."
+** ''Gist:'' Instead of asking how to make a deployment succeed, ask everything that would guarantee an outage—and systematically prevent those conditions.
+* '''The Pareto Principle (80/20 Rule)'''
+** ''Quote:'' "Roughly 80% of consequences come from 20% of causes."
+** ''Gist:'' A small fraction of features drives most user value, and a small fraction of code causes most bugs and latency.
+* '''Cunningham's Law'''
+** ''Quote:'' "The best way to get the right answer on the internet is not to ask a question; it's to post the wrong answer."
+** ''Gist:'' People are far quicker to correct a flawed concrete proposal than to generate an answer from scratch—useful in RFCs and design reviews.
