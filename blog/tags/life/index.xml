@@ -5,7 +5,18 @@
     <link>https://gerlacdt.github.io/blog/tags/life/</link>
     <description>Recent content in life on Daniel&#39;s programming rants</description>
     <generator>Hugo -- gohugo.io</generator>
-    <lastBuildDate>Fri, 18 Apr 2025 09:00:00 +0100</lastBuildDate><atom:link href="https://gerlacdt.github.io/blog/tags/life/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 03 Dec 2026 22:57:00 +0100</lastBuildDate><atom:link href="https://gerlacdt.github.io/blog/tags/life/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The 80% Rule: Why Strategic Slack Is Your Unfair Advantage</title>
+      <link>https://gerlacdt.github.io/blog/posts/strategic-slack/</link>
+      <pubDate>Thu, 03 Dec 2026 22:57:00 +0100</pubDate>
+      
+      <guid>https://gerlacdt.github.io/blog/posts/strategic-slack/</guid>
+      <description>Most ambitious people—and almost every engineering organization—treat 100% utilization as the gold standard of productivity. An empty slot on a calendar feels like wasted time. A sprint backlog that isn&amp;rsquo;t packed to the brim feels like a team coasting.
+Systems thinking tells a very different story: deliberately run your time, energy, and resources below 80% capacity.
+This isn&amp;rsquo;t soft advice about work-life balance or self-care. It comes straight from queuing theory, and it governs CPU schedulers, highways, software teams, and human attention with zero regard for how busy we want to feel.</description>
+    </item>
+    
     <item>
       <title>Routines for a healthy and happy life (as a software engineer)</title>
       <link>https://gerlacdt.github.io/blog/posts/routines/</link>

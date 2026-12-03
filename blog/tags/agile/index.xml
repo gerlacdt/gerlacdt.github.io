@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>agile on Daniel&#39;s programming rants</title>
+    <link>https://gerlacdt.github.io/blog/tags/agile/</link>
+    <description>Recent content in agile on Daniel&#39;s programming rants</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <lastBuildDate>Thu, 03 Dec 2026 11:00:00 +0200</lastBuildDate><atom:link href="https://gerlacdt.github.io/blog/tags/agile/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Team Topologies in Enterprise IT: Navigating Cognitive Load, Platform Design, and Team Autonomy</title>
+      <link>https://gerlacdt.github.io/blog/posts/team_topologies/</link>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0200</pubDate>
+      
+      <guid>https://gerlacdt.github.io/blog/posts/team_topologies/</guid>
+      <description>1. Why Team Structure Matters In large enterprises, slow software delivery is rarely caused by a lack of talent or outdated cloud tools. More often, the real culprit is organizational friction. As companies grow, they naturally drift into functional silos—splitting business analysts, frontend developers, backend engineers, QA, security, and IT operations into separate departments. While this looks tidy on an org chart, it creates a fragmented delivery pipeline bogged down by endless handoffs, ticket queues, and competing priorities.</description>
+    </item>
+    
+  </channel>
+</rss>
