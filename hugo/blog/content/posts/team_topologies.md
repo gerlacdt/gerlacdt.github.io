@@ -67,7 +67,9 @@ These four teams work together using three clear interaction modes:
 **Facilitating** (active coaching and upskilling).
 
 <p align="center">
-    <img src="/blog/img/team_topologies.jpeg" alt="team_topologies" class="medium-zoom-image" width="800">
+    <a href="/blog/img/team_topologies.jpeg" target="_blank" rel="noopener">
+        <img src="/blog/img/team_topologies.jpeg" alt="team_topologies" class="medium-zoom-image" width="800">
+    </a>
 </p>
 
 In a large enterprise, a single 8-person platform team cannot support dozens of
@@ -152,7 +154,9 @@ underneath, teams are left trapped behind a rigid layer they can't bypass or
 debug.
 
 <p align="center">
-    <img src="/blog/img/grim_wrapper.jpeg" alt="grim_wrapper" class="medium-zoom-image" width="800">
+    <a href="/blog/img/grim_wrapper.jpeg" target="_blank" rel="noopener">
+        <img src="/blog/img/grim_wrapper.jpeg" alt="grim_wrapper" class="medium-zoom-image" width="800">
+    </a>
 </p>
 
 ### Golden Paths Over Cages
